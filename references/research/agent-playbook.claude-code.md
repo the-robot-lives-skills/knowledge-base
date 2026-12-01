@@ -109,7 +109,7 @@ steps:
 
   - id: dispatch-subagents
     action: parallel-dispatch
-    method: "Agent tool with npl-tasker-sonnet subagent_type"
+    method: "Agent tool with generic-tasker subagent_type"
     agents:
       - name: book-scout
         queries: books
@@ -192,7 +192,7 @@ Use the Agent tool to dispatch subagents in parallel. All subagent calls go in t
 # In a single response, dispatch all agents simultaneously:
 
 Agent(
-  subagent_type: npl-tasker-sonnet,
+  subagent_type: tasker,
   prompt: """
   You are a book research scout. Find books on: [TOPIC]
   Target level: [LEVEL]
@@ -219,7 +219,7 @@ Agent(
 )
 
 Agent(
-  subagent_type: npl-tasker-sonnet,
+  subagent_type: tasker,
   prompt: """
   You are an article research scout. Find articles and tutorials on: [TOPIC]
   Target level: [LEVEL]
@@ -245,7 +245,7 @@ Agent(
 )
 
 Agent(
-  subagent_type: npl-tasker-sonnet,
+  subagent_type: tasker,
   prompt: """
   You are an academic paper research scout. Find papers on: [TOPIC]
   Target level: [LEVEL]
@@ -270,7 +270,7 @@ Agent(
 )
 
 Agent(
-  subagent_type: npl-tasker-sonnet,
+  subagent_type: tasker,
   prompt: """
   You are an open-access resource scout. Find free learning materials on: [TOPIC]
   Target level: [LEVEL]
